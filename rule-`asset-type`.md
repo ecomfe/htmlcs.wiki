@@ -28,5 +28,5 @@ Default value of attribute `type` (for `<link>/<style>/<script>`) does not need 
 
 ### format support
 
-:ok:
+Yes.
 
