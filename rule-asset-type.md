@@ -10,11 +10,11 @@ Default value of attribute `type` (for `<link>/<style>/<script>`) does not need 
 
 * `001`
 
-  For `<style>` and `<link>`, default value of attribute `type` (`text/css`) does not need to be set.
+  `link[type="text/css"], style[type="text/css"]` found.
 
 * `002`
 
-  For `<script>`, default value of attribute `type` (`text/javascript`) does not need to be set.
+  `script[type="text/javascript"]` found.
 
 ### config
 
