@@ -4,24 +4,36 @@
 
 ### description
 
-Attribute name must be lowercase. If not, it reports.
+Attribute name must be lowercased. If not, it reports.
+
+### sample
+
+```html
+<!-- Bad -->
+<img SRC="...">
+<img Src="...">
+
+<!-- Good -->
+<img src="...">
+```
 
 ### code
 
 * `029`
 
-  Attribute name not lowercase found.
+  Attribute name not lowercased found.
 
 ### config
 
 * `true`
 
-  Do check.
+  Do check / format.
 
 * `false`
 
-  Do not check.
+  Do not check / format.
 
 ### format support
 
 No.
+
