@@ -4,7 +4,7 @@
 
 ### description
 
-Default value of attribute `type` (for `<link>/<style>/<script>`) does not need to be set.
+Default value of attribute `type` (for `<link>/<style>/<script>`) does not need to be set. If set, it reports.
 
 ### code
 
