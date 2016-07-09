@@ -44,5 +44,5 @@ Value of boolean attributes should not be set. If found set, it reports.
 
 ### format support
 
-No.
+Yes.
 
