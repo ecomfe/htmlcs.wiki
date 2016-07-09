@@ -26,7 +26,7 @@ Default value of attribute `type` (for `<link>/<style>/<script>`) does not need 
 
 * `001`
 
-  `link[type="text/css"], style[type="text/css"]` found.
+  `link[type="text/css"]` or `style[type="text/css"]` found.
 
 * `002`
 
@@ -36,11 +36,11 @@ Default value of attribute `type` (for `<link>/<style>/<script>`) does not need 
 
 * `true`
 
-  Do check.
+  Do check / format.
 
 * `false`
 
-  Do not check.
+  Do not check / format.
 
 ### format support
 
