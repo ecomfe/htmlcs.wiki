@@ -4,9 +4,9 @@
 
 ### description
 
-Element\'s `id` and `name` should be unique in page. If found not, it reports.
+Element's `id` and `name` should be unique in page. If found not, it reports.
 
-ref: https://github.com/ecomfe/htmlcs/issues/82
+ref: [#82](https://github.com/ecomfe/htmlcs/issues/82)
 
 ### sample
 
