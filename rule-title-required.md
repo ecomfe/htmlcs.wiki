@@ -4,7 +4,7 @@
 
 ### description
 
-<title> required and it should be just after <meta> charset. If not found or in wrong position, it reports.
+`<title>` required and it should be just after `<meta>` charset (`<meta charset="...">`). If not found or in wrong position, it reports.
 
 ### sample
 
