@@ -36,4 +36,4 @@ Ids (value of attribute `id`) should be unique in page. If found duplicated ids,
 
 ### format support
 
-Yes.
+No.
