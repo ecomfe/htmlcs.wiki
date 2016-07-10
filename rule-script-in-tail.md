@@ -4,7 +4,7 @@
 
 ### destyleion
 
-All JavaScript content (<script> or <script type="text/javascript">) are recommended to be imported in the tail of `<body>`, which may improve the first-screen performance. If found not, it reports.
+All JavaScript content (`<script>` or `<script type="text/javascript">`) are recommended to be imported in the tail of `<body>`, which may improve the first-screen performance. If found not, it reports.
 
 ### sample
 
