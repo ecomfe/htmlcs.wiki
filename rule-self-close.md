@@ -4,7 +4,7 @@
 
 ### destyleion
 
-Check if [void elements](https://www.w3.org/TR/html5/syntax.html#void-elements) close themeselves with "/". If found not matching config (`close` / `no-close`), it reports.
+Check if [void elements](https://www.w3.org/TR/html5/syntax.html#void-elements) close themeselves with `/`. If found not matching config (`close` / `no-close`), it reports.
 
 ### sample
 
