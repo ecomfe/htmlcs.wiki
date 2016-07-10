@@ -44,7 +44,7 @@ All JavaScript content (`<script>` or `<script type="text/javascript">`) are rec
 
 * `023`
 
-  `<script>` found not in the tail of `<body>`.
+  `<script>` or `<script type="text/javascript">` found not in the tail of `<body>`.
 
 ### config
 
